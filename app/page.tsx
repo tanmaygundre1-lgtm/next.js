@@ -1,7 +1,7 @@
 import Image from "next/image";
-import Card from "@/app/componet/card";
+import Card from "@/componet/card";
 export default function Home() {
   return (
-<Card></Card>
+<Card title="i am tanmay" discription="working in big host"></Card>
   );
 }
